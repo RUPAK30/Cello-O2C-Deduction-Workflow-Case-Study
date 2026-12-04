@@ -1,5 +1,7 @@
 # Every Rupee — Canonical Specification & Quote-to-Cash Case Study
 
+> **Built Sep–Dec 2026 by Rupak Ghanpathi (ex-HDFC Bank Business Analyst), the way I worked at HDFC: BRD → rules → UAT → release.** Every change is in the commit history.
+
 **A discount promised in Sales gets paid for in Finance. Follow one rupee from the sales approval in Ten Today all the way to closed, balanced books—backed by 16 business rules and 31 executable browser tests.**
 
 [![Quote-to-Cash Route](https://img.shields.io/badge/Canonical_Spec-everyrupee--o2c.vercel.app-0F2742?style=flat-square)](https://everyrupee-o2c.vercel.app/)
