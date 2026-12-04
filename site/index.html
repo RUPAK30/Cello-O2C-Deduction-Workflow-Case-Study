@@ -118,6 +118,7 @@ table.rc tr.t td{font-weight:700;color:var(--ink);border-bottom:0;border-top:2px
 <p class="seal1">🔒 <b>Every approval and case is sealed (SHA-256) and anchored daily.</b> If anyone later changes a 6% approval to 10%, one click shows which entry changed.</p>
 <div class="st3"><a href="https://www.highradius.com/finsider/deduction-metrics-enterprises/" target="_blank" rel="noopener"><b>41 days</b> average to resolve a deduction <i>HighRadius analysis</i></a><a href="https://www.highradius.com/finsider/deduction-metrics-enterprises/" target="_blank" rel="noopener"><b>87%</b> of enterprises auto-write off some short-pays <i>Attain/CRF 2021</i></a><a href="https://cajournal.icai.org/article-details/audit-trail-requirements-responsibilities" target="_blank" rel="noopener"><b>FY24</b> auditors must certify the audit trail wasn't tampered with <i>ICAI · Rule 11(g)</i></a></div>
 <p class="tagnote">Enforced = a rule with a test · Computed = from the 25-bill sample · Sample data; no customer results claimed.</p>
+<p class="tagnote" style="margin-top:6px"><b>Built the way I worked at HDFC Bank: BRD → rules → UAT → release.</b> Built Oct–Nov 2026 by Rupak Ghanpathi · 330 commits across the case study and the live product, public on <a href="https://github.com/RUPAK30/Cello-O2C-Deduction-Workflow-Case-Study">GitHub</a>. 25 Oct: case study and BRD · 6 Nov: credit-note deadline rules · 7 Nov: quote-to-cash route to closed books · 7–17 Nov: live product with maker-checker, Ten Today handoff and tamper-evident history.</p>
 <details class="more1"><summary>In plain words, and who's who</summary><div class="plain"><p><b>In plain words:</b> a salesperson promises a shop a discount. Weeks later the shop pays less than the bill. This shows who decides whether that's right, and how the books still balance to the last rupee.</p></div><div class="cast"><span class="s"><b>Rahul</b> · sales rep (unapproved claims)</span><span class="s"><b>Kavita</b> · sales manager (approves discounts &amp; handles expired caps)</span><span class="f"><b>Asha</b> · AR executive (closes ≤₹10k &amp; submits &gt;₹10k)</span><span class="f"><b>Vikram</b> · finance controller (2nd approver &gt;₹10k)</span><span><b>Krishna Marketing, Surat</b> · distributor</span></div></details>
 </div></header>
 <nav class="pick"><div class="w"><p>Pick the outcome</p><div class="mode">
@@ -131,8 +132,8 @@ table.rc tr.t td{font-weight:700;color:var(--ink);border-bottom:0;border-top:2px
 <div class="close" id="close"></div>
 <div class="why"><b style="color:var(--ink)">What changes for the business.</b> Without the shared record, each of these is a ₹9,440 gap in receivables while finance and sales argue over email. With it, the approved part clears by rule the day the money lands, the unapproved part goes to the person who made the promise, and finance's own backlog never stops a sale.</div>
 
-<details class="deep" id="proof-wrap"><summary><b>Try to break a control</b><span>31 acceptance tests · RACI · traceability</span></summary><section class="proof" id="proof"><h2 class="nx">Make-or-Break Controls · Test Asha (Brand) &amp; Neha (Lender)</h2>
-<p class="pl">Instead of a static "all passed" table, pick a desk and <b>try to break a control</b>—or run all 31 acceptance tests against the live rule engine right here.</p>
+<details class="deep" id="proof-wrap"><summary><b>Try to break a control</b><span>31 acceptance tests (19 distributor, 12 lender) · RACI · traceability</span></summary><section class="proof" id="proof"><h2 class="nx">Make-or-Break Controls · Test Asha (Brand) &amp; Neha (Lender)</h2>
+<p class="pl">Instead of a static "all passed" table, pick a desk and <b>try to break a control</b>—or run all 31 acceptance tests (19 distributor, 12 lender) against the live rule engine right here.</p>
 <div style="background:#fff;border:1px solid #EDE5D8;border-radius:14px;padding:16px;margin-bottom:16px">
   <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
     <div style="display:flex;gap:6px;flex-wrap:wrap" id="mb-tabs">
@@ -162,7 +163,7 @@ table.rc tr.t td{font-weight:700;color:var(--ink);border-bottom:0;border-top:2px
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:10px">
       <div style="background:var(--bg);padding:10px 12px;border-radius:10px"><b style="font-size:1.15rem;color:var(--ink)">+14.0% vs +8.8%</b><small style="display:block;color:var(--mut)">Cello FY25→FY26 receivables (₹658→₹750 Cr) vs revenue (₹2,136→₹2,324 Cr)</small></div>
       <div style="background:var(--bg);padding:10px 12px;border-radius:10px"><b style="font-size:1.15rem;color:var(--tt)">≈ ₹34 Cr</b><small style="display:block;color:var(--mut)">Receivables growth above revenue pace (signal for discovery, not a diagnosis)</small></div>
-      <div style="background:var(--bg);padding:10px 12px;border-radius:10px"><b style="font-size:1.15rem;color:var(--teal)">30 Nov 2026</b><small style="display:block;color:var(--mut)">CGST s.34(2) credit-note window for FY25-26 supplies before GST is lost</small></div>
+      <div style="background:var(--bg);padding:10px 12px;border-radius:10px"><b style="font-size:1.15rem;color:var(--teal)">30 Nov 2026</b><small style="display:block;color:var(--mut)">Deadline now passed: the CGST s.34(2) window for credit notes on FY25-26 supplies. Credit notes issued after it no longer reduce GST.</small></div>
     </div>
     <p style="margin:0;font-size:.84rem;color:var(--mut)"><b>Downloads:</b> <a href="Cello_O2C_BRD.pdf" style="color:var(--navy);font-weight:600">BRD (PDF)</a> · <a href="Cello_O2C_Case_Study.pdf" style="color:var(--navy);font-weight:600">Full Case Study (PDF)</a> · <a href="Cello_O2C_One_Pager.pdf" style="color:var(--navy);font-weight:600">One-Pager (PDF)</a> · <a href="sources.html" style="color:var(--navy);font-weight:600">All Public Sources →</a></p>
   </div>
@@ -170,7 +171,7 @@ table.rc tr.t td{font-weight:700;color:var(--ink);border-bottom:0;border-top:2px
     <table style="width:100%;border-collapse:collapse;font-size:.82rem">
       <thead><tr style="border-bottom:1px solid var(--line);text-align:left;color:var(--mut)"><th style="padding:6px">Activity</th><th>Asha (AR Exec)</th><th>AR Lead</th><th>Vikram (Controller)</th><th>Rahul / Kavita (Sales)</th><th>Audit</th></tr></thead>
       <tbody>
-        <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">Match UTR &amp; split 194Q TDS</td><td><b>R</b></td><td>A</td><td>I</td><td>—</td><td>—</td></tr>
+        <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">Match the payment by bank reference (UTR) &amp; split out tax the buyer withheld (TDS u/s 194Q)</td><td><b>R</b></td><td>A</td><td>I</td><td>—</td><td>—</td></tr>
         <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">Verify unapproved / expired scheme</td><td>C</td><td>—</td><td>—</td><td><b>R / A</b></td><td>I</td></tr>
         <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">Close gap ≤ ₹10,000 with evidence</td><td><b>R</b></td><td>A</td><td>I</td><td>C</td><td>I</td></tr>
         <tr><td style="padding:6px">Approve gap &gt; ₹10,000 (BR-5)</td><td>Submits (Maker)</td><td>R</td><td><b>Approves (Checker)</b></td><td>C</td><td>I</td></tr>
@@ -182,7 +183,7 @@ table.rc tr.t td{font-weight:700;color:var(--ink);border-bottom:0;border-top:2px
       <thead><tr style="border-bottom:1px solid var(--line);text-align:left;color:var(--mut)"><th style="padding:6px">Pain Point</th><th>Control Spec</th><th>Rule &amp; UAT</th></tr></thead>
       <tbody>
         <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">Unreferenced bank receipts sit in suspense</td><td>Virtual account per distributor; hold if no invoice ref</td><td><code>BR-1 · UAT-01, UAT-15</code></td></tr>
-        <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">0.1% TDS u/s 194Q mistaken for short-payment</td><td>Auto-split 0.1% above ₹50L turnover to Form 26AS</td><td><code>BR-2 · UAT-02</code></td></tr>
+        <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">0.1% tax withheld by the buyer (TDS u/s 194Q, not a loss) mistaken for short-payment</td><td>Auto-split 0.1% above ₹50L turnover to Form 26AS</td><td><code>BR-2 · UAT-02</code></td></tr>
         <tr style="border-bottom:1px solid #F1F5F9"><td style="padding:6px">Verbal/over-cap discounts silently written off</td><td>Match Ten Today approval cap; route excess to Rep</td><td><code>BR-4, BR-10 · UAT-04, UAT-17</code></td></tr>
         <tr><td style="padding:6px">Single-person approval &amp; DB row tampering</td><td>Maker-checker &gt;₹10k + linked SHA-256 chain</td><td><code>BR-5 · UAT-06</code></td></tr>
       </tbody>
