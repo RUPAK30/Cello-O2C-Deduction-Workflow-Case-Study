@@ -13,6 +13,19 @@ Built by **Rupak Ghanpathi** ([Portfolio](https://rupak-lemon.vercel.app) · [Li
 
 [![Every Rupee Preview](preview.png)](https://everyrupee-o2c.vercel.app/)
 
+## Business problem
+A distributor pays ₹3,90,221 on a ₹4,00,000 invoice. The ₹9,779 gap is usually tax withheld, an approved discount and an unexplained remainder in one bank transfer. Nobody owns it, and undecided claims lose their GST credit-note route after 30 November.
+
+## System design & controls
+- **Every gap gets a reason, an owner and a deadline**, routed by rule; nothing is written off automatically.
+- **Approved discounts clear by rule** against the sealed Ten Today approval; only the unapproved excess goes back to Sales.
+- **Maker-checker above ₹10,000** and balanced double-entry vouchers on every settlement.
+- **Lender desk:** bounced EMIs routed by NACH return code, SMA ageing and RBI penal-charge rules.
+- **Tested:** 16 rules, 31 UAT cases running in the browser.
+
+## Live demo
+[Quote-to-cash route](https://everyrupee-o2c.vercel.app/) · [Brand desk](https://everyrupee-o2c.vercel.app/desk.html) · [Lender desk](https://everyrupee-o2c.vercel.app/lender.html) · [Interactive app](https://every-rupee-gets-owner.lovable.app/demo)
+
 ---
 
 ## Two Repositories, One System
@@ -126,4 +139,4 @@ npx serve site
 
 ---
 
-*Self-initiated case study built from Cello World Ltd's public filings (FY26 consolidated, FY25 restated) and public industry research · Internal processes and sample invoices are illustrative hypotheses, not confirmed company practice · Statutory tax and RBI rules are summarised from public sources as of Oct 2026 and do not constitute tax or legal advice.*
+*Built from Cello World Ltd's public filings (FY26 consolidated, FY25 restated) and public industry research · Internal processes and sample invoices are illustrative hypotheses, not confirmed company practice · Statutory tax and RBI rules are summarised from public sources as of Oct 2026 and do not constitute tax or legal advice.*
