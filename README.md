@@ -5,7 +5,7 @@
 **A discount promised in Sales gets paid for in Finance. Follow one rupee from the sales approval in Ten Today all the way to closed, balanced books—backed by 16 business rules and 31 executable browser tests.**
 
 [![Quote-to-Cash Route](https://img.shields.io/badge/Canonical_Spec-everyrupee--o2c.vercel.app-0F2742?style=flat-square)](https://everyrupee-o2c.vercel.app/)
-[![Interactive Product App](https://img.shields.io/badge/Interactive_Product_App-every--rupee--gets--owner.lovable.app-C2410C?style=flat-square)](https://every-rupee-gets-owner.lovable.app/)
+[![Interactive Product App](https://img.shields.io/badge/Interactive_Product_App-everyrupee--app.vercel.app-C2410C?style=flat-square)](https://everyrupee-app.vercel.app/)
 [![Brand Desk UAT](https://img.shields.io/badge/Brand_Desk-11_Rules_·_19%2F19_UAT_Passing-0F766E?style=flat-square)](https://everyrupee-o2c.vercel.app/desk.html?uat=1)
 [![Lender Desk UAT](https://img.shields.io/badge/Lender_Desk-5_Rules_·_12%2F12_UAT_Passing-0F766E?style=flat-square)](https://everyrupee-o2c.vercel.app/lender.html)
 
@@ -24,7 +24,7 @@ A distributor pays ₹3,90,221 on a ₹4,00,000 invoice. The ₹9,779 gap is usu
 - **Tested:** 16 rules, 31 UAT cases running in the browser.
 
 ## Live demo
-[Quote-to-cash route](https://everyrupee-o2c.vercel.app/) · [Brand desk](https://everyrupee-o2c.vercel.app/desk.html) · [Lender desk](https://everyrupee-o2c.vercel.app/lender.html) · [Interactive app](https://every-rupee-gets-owner.lovable.app/demo)
+[Quote-to-cash route](https://everyrupee-o2c.vercel.app/) · [Brand desk](https://everyrupee-o2c.vercel.app/desk.html) · [Lender desk](https://everyrupee-o2c.vercel.app/lender.html) · [Interactive app](https://everyrupee-app.vercel.app/demo)
 
 ---
 
@@ -33,7 +33,7 @@ A distributor pays ₹3,90,221 on a ₹4,00,000 invoice. The ₹9,779 gap is usu
 | Repository | Live URL | Role in the Architecture |
 | :--- | :--- | :--- |
 | **Canonical Spec & Case Study** *(this repo)* | [`everyrupee-o2c.vercel.app`](https://everyrupee-o2c.vercel.app/) | The complete business analysis and executable specification: interactive **Quote-to-Cash Route** (`/`), **Case Study** (`/case-study.html`), **Brand O2C Desk** (`/desk.html` — 11 rules, 19 UAT tests), **Lender NACH Desk** (`/lender.html` — 5 rules, 12 UAT tests), **BRD**, and **Sources**. |
-| **Interactive Full-Stack Product** ([`RUPAK30/every-rupee-gets-owner`](https://github.com/RUPAK30/every-rupee-gets-owner)) | [`every-rupee-gets-owner.lovable.app`](https://every-rupee-gets-owner.lovable.app/) | TanStack Start + TypeScript + Postgres application enforcing the same invariants in integer paise, with SHA-256 hash-chained case logs, private saved workspaces, and 27 Vitest unit/contract tests. |
+| **Interactive Full-Stack Product** ([`RUPAK30/every-rupee-gets-owner`](https://github.com/RUPAK30/every-rupee-gets-owner)) | [`everyrupee-app.vercel.app`](https://everyrupee-app.vercel.app/) | TanStack Start + TypeScript + Postgres application enforcing the same invariants in integer paise, with SHA-256 hash-chained case logs, private saved workspaces, and 27 Vitest unit/contract tests. |
 
 ---
 
@@ -46,7 +46,7 @@ Follows invoice **`INV-5031`** (**₹4,00,000** billed to *Krishna Marketing, Su
 2. **Outcome 2 · Over-deducted (`₹8,000 incl. GST` approved):** Distributor still deducts ₹9,440. The engine clears the approved **₹8,000** by rule and routes only the **₹1,440** unapproved excess back to **Rahul** (Sales Rep) with a 3-day SLA (`BR-8` / `BR-10`).
 3. **Outcome 3 · Expired (`Invoice after approval window`):** Nothing clears automatically. Routed to **Kavita** (Sales Manager who signed the approval) to re-authorize or recover.
 
-Includes a **60-second interactive explainer tour** for non-finance readers and direct handoff links into both [Ten Today's cockpit](https://tentoday.vercel.app/cockpit.html?km=1) and [Every Rupee's desk](https://every-rupee-gets-owner.lovable.app/demo).
+Includes a **60-second interactive explainer tour** for non-finance readers and direct handoff links into both [Ten Today's cockpit](https://tentoday.vercel.app/cockpit.html?km=1) and [Every Rupee's desk](https://everyrupee-app.vercel.app/demo).
 
 ---
 
@@ -133,9 +133,9 @@ npx serve site
 
 ## Related Portfolio Artifacts by Rupak Ghanpathi
 
-1. **[Every Rupee — Interactive Full-Stack App](https://every-rupee-gets-owner.lovable.app/)** ([`RUPAK30/every-rupee-gets-owner`](https://github.com/RUPAK30/every-rupee-gets-owner)) — TanStack Start + TypeScript + Postgres workspace with SHA-256 tamper-evident history and 27 Vitest tests.
+1. **[Every Rupee — Interactive Full-Stack App](https://everyrupee-app.vercel.app/)** ([`RUPAK30/every-rupee-gets-owner`](https://github.com/RUPAK30/every-rupee-gets-owner)) — TanStack Start + TypeScript + Postgres workspace with SHA-256 tamper-evident history and 27 Vitest tests.
 2. **[Ten Today — B2B Sales Execution Module](https://tentoday.vercel.app/)** — Caps field sales reps at 10 ranked daily actions, enforces discount approval freezes, and issues the `APV-2026-041` approval record traced on this site.
-3. **[Viraam — 2½-Minute Standup Close](https://lull-hr.vercel.app/)** — Calendar-anchored team meeting close with aggregate-only Friday reporting and 100 automated tests.
+3. **[Viraam — 2½-Minute Standup Close](https://viraam-hr.vercel.app/)** — Calendar-anchored team meeting close with aggregate-only Friday reporting and 100 automated tests.
 
 ---
 
